@@ -13,7 +13,7 @@ const FeatureCard = ({ icon, title, content, index }) => (
     className={`flex flex-row p-6 rounded-[20px] ${
       index !== features.length - 1 ? "mb-6" : "mb-0"
     } feature-card relative bg-gray-800/80 backdrop-blur-md shadow-xl`}
-  >
+  >``
     <div
       className={`w-[64px] h-[64px] rounded-full ${styles.flexCenter} bg-dimBlue z-10`}
     >
@@ -32,12 +32,12 @@ const FeatureCard = ({ icon, title, content, index }) => (
 
 // Team Members Array
 const teamMembers = [
-  { name: "Amit Sharma", role: "CEO", img: "images/t1.webp" },
+  { name: "Amit Sharma", role: "CEO", img: "images/t1.jpg" },
   { name: "Priya Mehta", role: "Head of Finance", img: "images/t2.jpg" },
   { name: "Rohan Verma", role: "Tech Lead", img: "images/t3.jpg" },
   { name: "Sneha Kapoor", role: "Marketing Manager", img: "images/t4.jpg" },
   { name: "Arjun Rao", role: "Operations Head", img: "images/t5.jpg" },
-  { name: "Neha Singh", role: "Creative Director", img: "images/t6.jpg" },
+  { name: "Neha Singh", role: "Creative Director", img: "/images/t6.jpg" },
 ];
 
 const About = () => {

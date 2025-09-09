@@ -1,4 +1,4 @@
-import { card, apple, google } from '../assets'
+import { card, apple, google, houseSearching, vehicleSale, riceField } from '../assets'
 import styles, { layout } from '../style'
 
 import { motion } from 'framer-motion'
@@ -43,7 +43,7 @@ const CardDeal = () => (
                 className={layout.sectionImg}
             >
                 <img
-                    src="images/House searching-rafiki.svg"
+                    src={houseSearching}
                     alt="billing"
                     className="md:max-w-none max-w-lg w-[80%] h-auto"
                 />
@@ -60,7 +60,7 @@ const CardDeal = () => (
                 className={layout.sectionImgReverse}
             >
                 <img
-                    src="/images/Vehicle Sale-rafiki.svg"
+                    src={vehicleSale}
                     alt="billing"
                     className="md:max-w-none max-w-lg w-[100%] h-auto relative z-[5]"
                 />
@@ -137,7 +137,7 @@ const CardDeal = () => (
                 className={layout.sectionImg}
             >
                 <img
-                    src="images/rice field-rafiki.svg"
+                    src={riceField}
                     alt="alternative"
                     className="md:max-w-none max-w-lg w-[80%] h-auto"
                 />

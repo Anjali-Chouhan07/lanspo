@@ -11,6 +11,13 @@ import {
     star,
 } from '../assets'
 
+import {
+    bank1, bank2, bank3,
+    whe1, whe2, whe3,
+    agr1, agri2, agri3,
+    ree1, re2, re3
+} from "../assets";
+
 export const groupCompanies = [
     {
       id: 1,
@@ -72,12 +79,6 @@ export const navLinks = [
     },
    
 ]
-import {
-    bank1, bank2, bank3,
-    whe1, whe2, whe3,
-    agr1, agri2, agri3,
-    ree1, re2, re3
-  } from "../assets";
   
 
 export const features = [

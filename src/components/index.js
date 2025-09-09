@@ -6,6 +6,9 @@ import CTA from "./CTA";
 import Footer from "./Footer";
 import Hero from "./Hero";
 
+export { default as PrivacyPolicy } from "./PrivacyPolicy";
+export { default as Terms } from "./TermsAndCondition";
+export { default as Disclaimer } from "./Disclaimer";
 
 export { default as About } from "./About";
 export { default as ContactUs } from "./ContactUs";

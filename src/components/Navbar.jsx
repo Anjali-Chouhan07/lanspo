@@ -1,5 +1,5 @@
 import { useState } from "react";
-import {  menu } from "../assets";
+import { menu, close } from "../assets";
 import { navLinks } from "../constants";
 import { Link } from "react-router-dom";
 

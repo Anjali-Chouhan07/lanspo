@@ -9,6 +9,7 @@ import send from "./Send.svg";
 import shield from "./Shield.svg";
 import star from "./Star.svg";
 import menu from "./menu.svg";
+import close from "./menu.svg";
 
 import google from "./google.svg";
 import apple from "./apple.svg";
@@ -18,6 +19,16 @@ import instagram from "./instagram.svg";
 import linkedin from "./linkedin.svg";
 import twitter from "./twitter.svg";
 
+
+// Hero images
+export { default as heroRealEstate } from "/images/sean-pollock-PhYq704ffdA-unsplash.jpg";
+export { default as heroEV } from "/images/josh-beech-tXJhAFVOHVk-unsplash.jpg";
+export { default as heroAgriculture } from "/images/richard-t-yovhXPl8V1M-unsplash.jpg";
+
+// CardDeal images
+export { default as houseSearching } from "/images/House searching-rafiki.svg";
+export { default as vehicleSale } from "/images/Vehicle Sale-rafiki.svg";
+export { default as riceField } from "/images/rice field-rafiki.svg";
 
 export { default as agr1 } from "/images/agr1.jpg";
 export { default as agri2 } from "/images/agri2.jpg";
@@ -35,7 +46,6 @@ export { default as re3 } from "/images/re3.jpg";
 export { default as whe1 } from "/images/whe1.jpg";
 export { default as whe2 } from "/images/whe2.jpg";
 export { default as whe3 } from "/images/whe3.jpg";
-
 
 // Team members
 export { default as t1 } from "/images/t1.webp";
@@ -58,6 +68,7 @@ export {
   shield,
   star,
   menu,
+  close,
   
   google,
   apple,

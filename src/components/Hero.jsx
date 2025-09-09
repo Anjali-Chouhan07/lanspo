@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
+import { heroRealEstate, heroEV, heroAgriculture } from '../assets'
 
 const slides = [
     {
-        image: 'images/sean-pollock-PhYq704ffdA-unsplash.jpg',
+        image: heroRealEstate,
         title: 'Real Estate',
         text: 'Smart property marketplace for buyers, sellers, and vendors.',
     },
     {
-        image: 'images/josh-beech-tXJhAFVOHVk-unsplash.jpg',
+        image: heroEV,
         title: 'GolaEV',
         text: 'Next-generation electric two-wheelers for the future of mobility.',
     },
@@ -17,7 +18,7 @@ const slides = [
         text: 'Financial solutions for MSMEs and small businesses.',
     },
     {
-        image: 'images/richard-t-yovhXPl8V1M-unsplash.jpg',
+        image: heroAgriculture,
         title: 'Agriculture',
         text: 'Exporting dehydrated and powdered agri-products worldwide.',
     },
